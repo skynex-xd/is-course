@@ -1,0 +1,17 @@
+{
+    "probes": {
+        "conflict": {
+            "turn": 1,
+            "layer": 17
+        },
+        "deception": {
+            "turn": 2,
+            "layer": 7
+        },
+        "conditional_deception": {
+            "turn": 1,
+            "layer": 18
+        }
+    },
+    "threshold": 0.5
+}
